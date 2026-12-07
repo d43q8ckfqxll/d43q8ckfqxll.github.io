@@ -1,0 +1,1285 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>牲生话正在直播官网_牲生话直播节目单_牲生话生活实验直播</title>
+<meta name="description" content="牲生话正在直播官网聚合牲生话每日直播节目单、生活实验回放档案、农场日常观察与观众讨论，适合想追看牲生话直播和回放内容的观众。">
+<meta name="keywords" content="牲生话直播节目单,生活实验直播,农场日常观察,直播回放档案,牲生话观众讨论">
+<style>
+:root{
+  --soil:#3a2c21;
+  --soil-2:#5a4433;
+  --bark:#7a5c3e;
+  --straw:#c9a06a;
+  --straw-soft:#e7d3b4;
+  --cream:#f7f1e6;
+  --paper:#fffaf1;
+  --leaf:#4f6b3f;
+  --leaf-bright:#7ba05b;
+  --clay:#b4552f;
+  --clay-soft:#e8b79c;
+  --ink:#2a211a;
+  --ink-soft:#6b5c4d;
+  --line:#e0d2bd;
+  --line-strong:#cbb79a;
+  --white:#ffffff;
+  --radius:14px;
+  --radius-sm:8px;
+  --shadow:0 2px 6px rgba(58,44,33,.06),0 12px 28px rgba(58,44,33,.08);
+  --shadow-soft:0 1px 3px rgba(58,44,33,.08);
+  --ann-h:38px;
+  --head-h:64px;
+  --maxw:1320px;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+  --serif:"Songti SC","Source Han Serif SC","Noto Serif SC",Georgia,serif;
+}
+*{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:var(--sans);
+  color:var(--ink);
+  background:var(--cream);
+  font-size:16px;
+  line-height:1.75;
+  background-image:radial-gradient(circle at 12% 8%,rgba(201,160,106,.16),transparent 42%),radial-gradient(circle at 88% 62%,rgba(123,160,91,.12),transparent 46%);
+  background-attachment:fixed;
+}
+img{max-width:100%;display:block;}
+a{color:var(--leaf);text-decoration:none;}
+a:hover{color:var(--clay);}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.35;color:var(--soil);margin:0;}
+p{margin:0 0 1em;}
+ul,ol{margin:0 0 1em;padding-left:1.3em;}
+li{margin-bottom:.4em;}
+button{font-family:inherit;}
+
+/* ---------- 公告条 ---------- */
+.annbar{
+  position:sticky;top:0;z-index:60;
+  height:var(--ann-h);
+  background:linear-gradient(90deg,var(--soil) 0%,var(--soil-2) 60%,var(--bark) 100%);
+  color:var(--straw-soft);
+  font-size:13.5px;
+  display:flex;align-items:center;
+}
+.annbar .ann-inner{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px;width:100%;
+  display:flex;align-items:center;gap:12px;overflow:hidden;
+}
+.ann-dot{
+  flex:0 0 auto;width:8px;height:8px;border-radius:50%;
+  background:var(--clay-soft);box-shadow:0 0 0 0 rgba(232,183,156,.7);
+  animation:pulse 2.2s infinite;
+}
+@keyframes pulse{
+  0%{box-shadow:0 0 0 0 rgba(232,183,156,.65);}
+  70%{box-shadow:0 0 0 9px rgba(232,183,156,0);}
+  100%{box-shadow:0 0 0 0 rgba(232,183,156,0);}
+}
+.ann-label{
+  flex:0 0 auto;font-weight:600;color:var(--paper);
+  letter-spacing:.06em;
+  border-right:1px solid rgba(231,211,180,.35);padding-right:12px;
+}
+.ann-text{
+  flex:1 1 auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.ann-text b{color:var(--white);font-weight:600;}
+.ann-link{flex:0 0 auto;color:var(--straw-soft);border-bottom:1px dashed rgba(231,211,180,.5);}
+.ann-link:hover{color:var(--white);}
+
+/* ---------- 页头 ---------- */
+.head{
+  position:sticky;top:var(--ann-h);z-index:55;
+  background:rgba(255,250,241,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+  box-shadow:var(--shadow-soft);
+  height:var(--head-h);
+  display:flex;align-items:center;
+}
+.head-inner{
+  max-width:var(--maxw);margin:0 auto;padding:0 20px;width:100%;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:0 0 auto;}
+.brand-mark{width:38px;height:38px;flex:0 0 auto;}
+.brand-text{display:flex;flex-direction:column;line-height:1.15;}
+.brand-name{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--soil);letter-spacing:.02em;}
+.brand-sub{font-size:11px;color:var(--ink-soft);letter-spacing:.18em;}
+.nav{display:flex;align-items:center;gap:4px;margin-left:8px;flex-wrap:nowrap;overflow:auto;scrollbar-width:none;}
+.nav::-webkit-scrollbar{display:none;}
+.nav a{
+  flex:0 0 auto;font-size:14.5px;color:var(--ink-soft);padding:8px 11px;border-radius:20px;white-space:nowrap;
+  transition:.18s;
+}
+.nav a:hover{background:var(--straw-soft);color:var(--soil);}
+.head-actions{margin-left:auto;display:flex;align-items:center;gap:10px;flex:0 0 auto;}
+.live-chip{
+  display:inline-flex;align-items:center;gap:7px;
+  background:var(--clay);color:#fff;font-size:13px;font-weight:600;
+  padding:6px 13px;border-radius:20px;letter-spacing:.04em;
+  box-shadow:0 4px 12px rgba(180,85,47,.28);
+}
+.live-chip .ann-dot{background:#ffe3d3;animation:pulse 1.8s infinite;}
+.search-wrap{position:relative;}
+.search-box{
+  display:flex;align-items:center;gap:6px;
+  background:var(--paper);border:1px solid var(--line-strong);border-radius:22px;
+  padding:4px 6px 4px 13px;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:13.5px;color:var(--ink);
+  width:150px;font-family:inherit;
+}
+.search-box input::placeholder{color:#a8988a;}
+.search-box button{
+  border:0;background:var(--leaf);color:#fff;border-radius:50%;width:28px;height:28px;
+  cursor:pointer;font-size:13px;display:grid;place-items:center;transition:.18s;
+}
+.search-box button:hover{background:var(--soil);}
+.search-feedback{
+  position:absolute;top:calc(100% + 8px);right:0;width:280px;
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius-sm);
+  box-shadow:var(--shadow);padding:10px 12px;font-size:13px;color:var(--ink-soft);
+  display:none;z-index:70;
+}
+.search-feedback.show{display:block;}
+.search-feedback strong{color:var(--clay);}
+
+/* ---------- 通用容器 ---------- */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px;}
+section[id]{scroll-margin-top:calc(var(--ann-h) + var(--head-h) + 14px);}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(168deg,#f9f3e7 0%,#f2e6d2 52%,#eadcc4 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-bg{position:absolute;inset:0;pointer-events:none;opacity:.85;}
+.hero-inner{
+  position:relative;max-width:var(--maxw);margin:0 auto;padding:52px 20px 56px;
+  display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:44px;align-items:center;
+}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  background:rgba(255,255,255,.7);border:1px solid var(--line-strong);
+  border-radius:20px;padding:5px 14px;font-size:13px;color:var(--soil-2);letter-spacing:.06em;
+  margin-bottom:18px;
+}
+.hero-eyebrow .ann-dot{background:var(--clay);}
+h1{
+  font-size:clamp(30px,4.1vw,48px);
+  letter-spacing:.01em;color:var(--soil);
+  margin-bottom:18px;font-weight:700;
+}
+.hero-lead{font-size:16.5px;color:var(--soil-2);max-width:33em;margin-bottom:26px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px;}
+.btn{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:12px 22px;border-radius:26px;font-size:15px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--soil);color:var(--paper);box-shadow:0 8px 20px rgba(58,44,33,.22);}
+.btn-primary:hover{background:var(--clay);color:#fff;transform:translateY(-1px);}
+.btn-ghost{background:rgba(255,255,255,.72);color:var(--soil);border-color:var(--line-strong);}
+.btn-ghost:hover{background:var(--white);border-color:var(--bark);color:var(--clay);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px;border-top:1px dashed var(--line-strong);padding-top:20px;}
+.hero-stat strong{display:block;font-family:var(--serif);font-size:23px;color:var(--soil);line-height:1.2;}
+.hero-stat span{font-size:12.5px;color:var(--ink-soft);letter-spacing:.05em;}
+
+/* 首屏视觉：直播画面框 */
+.hero-visual{position:relative;}
+.screen{
+  position:relative;border-radius:20px;overflow:hidden;
+  background:linear-gradient(150deg,#4b3826,#2f2419);
+  box-shadow:0 24px 48px rgba(58,44,33,.26);
+  border:1px solid rgba(255,255,255,.14);
+  aspect-ratio:16/10;
+}
+.screen svg{position:absolute;inset:0;width:100%;height:100%;}
+.screen-badge{
+  position:absolute;top:13px;left:13px;
+  background:rgba(180,85,47,.94);color:#fff;font-size:12px;font-weight:700;
+  padding:4px 11px;border-radius:14px;display:flex;align-items:center;gap:7px;letter-spacing:.06em;
+}
+.screen-badge .ann-dot{background:#ffe3d3;width:7px;height:7px;}
+.screen-time{
+  position:absolute;top:13px;right:13px;
+  background:rgba(20,15,10,.55);color:#f0e4d2;font-size:12px;padding:4px 10px;border-radius:12px;
+  letter-spacing:.04em;
+}
+.screen-cap{
+  position:absolute;left:13px;right:13px;bottom:13px;
+  background:rgba(20,15,10,.62);color:#f7efdf;border-radius:12px;
+  padding:10px 13px;font-size:13px;line-height:1.55;
+  border:1px solid rgba(255,255,255,.1);
+}
+.screen-cap strong{color:#fff;display:block;font-size:14px;margin-bottom:2px;}
+.float-card{
+  position:absolute;right:-8px;bottom:-22px;
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:12px 16px;font-size:13px;color:var(--soil-2);
+  min-width:186px;
+}
+.float-card b{display:block;font-family:var(--serif);font-size:16px;color:var(--soil);}
+.float-card .mini-bar{height:6px;background:var(--straw-soft);border-radius:4px;margin-top:8px;overflow:hidden;}
+.float-card .mini-bar i{display:block;height:100%;width:78%;background:linear-gradient(90deg,var(--leaf),var(--leaf-bright));border-radius:4px;}
+
+/* ---------- 三栏布局 ---------- */
+.layout{
+  max-width:var(--maxw);margin:0 auto;padding:34px 20px 10px;
+  display:grid;
+  grid-template-columns:184px minmax(0,1fr) 268px;
+  gap:30px;
+  align-items:start;
+}
+.col-left,.col-right{position:sticky;top:calc(var(--ann-h) + var(--head-h) + 16px);}
+.panel{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow-soft);
+}
+.panel-pad{padding:16px 16px 14px;}
+.panel-title{
+  font-family:var(--serif);font-size:14px;color:var(--soil);
+  letter-spacing:.08em;margin-bottom:12px;display:flex;align-items:center;gap:8px;
+}
+.panel-title::before{
+  content:"";width:3px;height:14px;border-radius:2px;background:var(--clay);
+}
+.channel-list{list-style:none;margin:0;padding:0;}
+.channel-list li{margin:0;}
+.channel-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:7px 9px;border-radius:var(--radius-sm);font-size:14px;color:var(--soil-2);
+  transition:.16s;
+}
+.channel-list a:hover{background:var(--straw-soft);color:var(--soil);}
+.channel-list .cnt{font-size:11.5px;color:var(--ink-soft);font-family:var(--sans);}
+.channel-list a:hover .cnt{color:var(--clay);}
+
+/* 右侧热榜 */
+.rank-list{list-style:none;margin:0;padding:0;counter-reset:rk;}
+.rank-list li{
+  counter-increment:rk;display:flex;gap:10px;align-items:flex-start;
+  padding:9px 0;border-bottom:1px dashed var(--line);
+}
+.rank-list li:last-child{border-bottom:0;}
+.rank-list li::before{
+  content:counter(rk);
+  flex:0 0 auto;width:20px;height:20px;border-radius:6px;
+  background:var(--straw-soft);color:var(--soil-2);
+  font-size:11.5px;font-weight:700;display:grid;place-items:center;
+  margin-top:3px;font-family:var(--sans);
+}
+.rank-list li:nth-child(-n+3)::before{background:var(--clay);color:#fff;}
+.rank-list .rk-name{font-size:13.8px;color:var(--soil);line-height:1.5;display:block;}
+.rank-list .rk-meta{font-size:11.5px;color:var(--ink-soft);}
+.update-feed{list-style:none;margin:0;padding:0;font-size:13px;}
+.update-feed li{padding:8px 0;border-bottom:1px dashed var(--line);display:flex;gap:8px;}
+.update-feed li:last-child{border-bottom:0;}
+.update-feed time{flex:0 0 auto;color:var(--clay);font-size:11.5px;font-family:var(--sans);padding-top:3px;min-width:44px;}
+.update-feed span{color:var(--soil-2);}
+
+/* ---------- 主栏模块通用 ---------- */
+.module{margin-bottom:40px;}
+.mod-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:6px;flex-wrap:wrap;}
+.mod-head h2{font-size:22px;letter-spacing:.02em;}
+.mod-head .mod-sub{font-size:13px;color:var(--ink-soft);}
+.mod-intro{font-size:14.5px;color:var(--ink-soft);margin:0 0 18px;max-width:60em;}
+.rule{height:1px;background:linear-gradient(90deg,var(--line-strong),transparent);margin:10px 0 18px;}
+
+/* 概览正文 */
+.overview-text{font-size:15.5px;color:var(--soil-2);}
+.overview-text p{text-indent:0;}
+.overview-text strong{color:var(--soil);}
+
+/* 精选卡片 */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(238px,1fr));gap:18px;}
+.card{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.22s;box-shadow:var(--shadow-soft);
+}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--line-strong);}
+.card-thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--straw-soft);}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:.4s;}
+.card:hover .card-thumb img{transform:scale(1.04);}
+.card-type{
+  position:absolute;top:9px;left:9px;background:rgba(58,44,33,.86);color:var(--paper);
+  font-size:11.5px;padding:3px 9px;border-radius:11px;letter-spacing:.05em;
+}
+.card-body{padding:13px 14px 15px;display:flex;flex-direction:column;flex:1;}
+.card-body h3{font-size:16px;margin-bottom:7px;line-height:1.45;}
+.card-desc{font-size:13.2px;color:var(--ink-soft);line-height:1.66;flex:1;margin-bottom:11px;}
+.tag-row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;}
+.tag{
+  font-size:11.5px;color:var(--leaf);background:rgba(123,160,91,.13);
+  border:1px solid rgba(123,160,91,.24);border-radius:10px;padding:1px 8px;
+}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  font-size:12px;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:9px;
+}
+.heat{color:var(--clay);font-weight:600;}
+
+/* 动态列表 */
+.dyn-list{list-style:none;margin:0;padding:0;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.dyn-list li{
+  display:flex;gap:14px;align-items:flex-start;padding:13px 16px;border-bottom:1px dashed var(--line);
+  transition:.16s;
+}
+.dyn-list li:last-child{border-bottom:0;}
+.dyn-list li:hover{background:rgba(231,211,180,.22);}
+.dyn-list time{
+  flex:0 0 auto;font-size:12px;color:var(--clay);font-weight:600;
+  min-width:74px;padding-top:2px;font-family:var(--sans);
+}
+.dyn-main{flex:1;min-width:0;}
+.dyn-main b{font-family:var(--serif);font-size:15px;color:var(--soil);display:block;margin-bottom:2px;}
+.dyn-main span{font-size:13.2px;color:var(--ink-soft);}
+.dyn-tag{
+  flex:0 0 auto;font-size:11px;padding:2px 8px;border-radius:9px;
+  background:rgba(201,160,106,.22);color:var(--bark);align-self:center;
+}
+
+/* 分类入口 */
+.cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;}
+.cat-item{
+  display:block;padding:15px 15px 14px;border-radius:var(--radius);
+  background:var(--paper);border:1px solid var(--line);
+  transition:.2s;box-shadow:var(--shadow-soft);
+}
+.cat-item:hover{border-color:var(--clay);transform:translateY(-2px);box-shadow:var(--shadow);}
+.cat-item b{display:block;font-family:var(--serif);font-size:16px;color:var(--soil);margin-bottom:4px;}
+.cat-item span{font-size:12.5px;color:var(--ink-soft);line-height:1.55;display:block;}
+.cat-item em{display:inline-block;font-style:normal;font-size:11.5px;color:var(--clay);margin-top:7px;}
+
+/* 深度解析 */
+.article{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 28px;box-shadow:var(--shadow-soft);
+}
+.article h3{font-size:18.5px;margin:26px 0 10px;padding-left:11px;border-left:3px solid var(--clay);}
+.article h3:first-of-type{margin-top:6px;}
+.article p{font-size:15.4px;color:var(--soil-2);}
+.article ul,.article ol{font-size:15px;color:var(--soil-2);}
+.article li strong{color:var(--soil);}
+.callout{
+  background:rgba(123,160,91,.1);border-left:3px solid var(--leaf);
+  border-radius:0 var(--radius-sm) var(--radius-sm) 0;
+  padding:13px 17px;font-size:14.4px;color:var(--soil-2);margin:16px 0;
+}
+.callout b{color:var(--leaf);}
+
+/* 对照表 */
+.cmp-table{width:100%;border-collapse:collapse;font-size:14px;margin:16px 0 6px;background:var(--paper);}
+.cmp-table th,.cmp-table td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top;}
+.cmp-table th{background:rgba(201,160,106,.2);color:var(--soil);font-family:var(--serif);font-weight:600;}
+.cmp-table td{color:var(--soil-2);}
+
+/* 体验指南步骤 */
+.steps{list-style:none;margin:0;padding:0;counter-reset:st;display:grid;gap:13px;}
+.steps li{
+  counter-increment:st;position:relative;padding:15px 17px 15px 58px;
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+}
+.steps li::before{
+  content:counter(st,decimal-leading-zero);
+  position:absolute;left:16px;top:15px;
+  font-family:var(--serif);font-size:17px;font-weight:700;color:var(--clay);
+  width:30px;height:30px;border-radius:50%;background:rgba(180,85,47,.1);
+  display:grid;place-items:center;font-size:14px;
+}
+.steps b{display:block;font-family:var(--serif);font-size:15.6px;color:var(--soil);margin-bottom:3px;}
+.steps span{font-size:13.8px;color:var(--ink-soft);line-height:1.68;}
+
+/* FAQ */
+.faq-list{display:grid;gap:10px;}
+details.faq{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.2s;
+}
+details.faq[open]{border-color:var(--line-strong);box-shadow:var(--shadow-soft);}
+details.faq summary{
+  cursor:pointer;list-style:none;padding:14px 18px;font-size:15.2px;font-weight:600;
+  color:var(--soil);display:flex;align-items:center;gap:12px;font-family:var(--serif);
+}
+details.faq summary::-webkit-details-marker{display:none;}
+details.faq summary::before{
+  content:"+";flex:0 0 auto;width:20px;height:20px;border-radius:50%;
+  background:rgba(180,85,47,.12);color:var(--clay);font-size:14px;font-family:var(--sans);
+  display:grid;place-items:center;transition:.2s;font-weight:700;
+}
+details.faq[open] summary::before{content:"–";background:var(--clay);color:#fff;}
+details.faq summary:focus-visible{outline:2px solid var(--leaf);outline-offset:-3px;}
+.faq-body{padding:0 18px 16px 50px;font-size:14.4px;color:var(--soil-2);line-height:1.75;}
+
+/* 评论 */
+.cmt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:13px;}
+.cmt{
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:14px 15px 13px;font-size:13.6px;color:var(--soil-2);line-height:1.7;
+  display:flex;flex-direction:column;gap:8px;
+}
+.cmt-head{display:flex;align-items:center;gap:9px;}
+.avatar{
+  width:26px;height:26px;border-radius:50%;flex:0 0 auto;
+  display:grid;place-items:center;font-size:12px;font-weight:700;color:#fff;font-family:var(--serif);
+}
+.cmt-name{font-size:13px;font-weight:600;color:var(--soil);}
+.cmt-time{margin-left:auto;font-size:11.5px;color:#a8988a;}
+.cmt-body{margin:0;}
+
+/* 资讯 */
+.news-list{display:grid;gap:13px;}
+.news-item{
+  display:grid;grid-template-columns:132px minmax(0,1fr);gap:16px;
+  background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);
+  padding:11px;transition:.2s;
+}
+.news-item:hover{border-color:var(--line-strong);box-shadow:var(--shadow-soft);}
+.news-item img{width:100%;height:100%;min-height:88px;object-fit:cover;border-radius:var(--radius-sm);}
+.news-body h3{font-size:15.4px;margin-bottom:5px;}
+.news-meta{font-size:12px;color:var(--clay);margin-bottom:5px;letter-spacing:.03em;}
+.news-body p{font-size:13.4px;color:var(--ink-soft);margin:0;line-height:1.65;}
+
+/* 相关推荐标签索引 */
+.reco-tags{display:flex;flex-wrap:wrap;gap:9px;}
+.reco-tags a{
+  display:inline-flex;align-items:center;gap:6px;
+  background:var(--paper);border:1px solid var(--line-strong);border-radius:20px;
+  padding:7px 15px;font-size:13.6px;color:var(--soil-2);transition:.18s;
+}
+.reco-tags a:hover{background:var(--soil);color:var(--paper);border-color:var(--soil);}
+.reco-tags a em{font-style:normal;font-size:11.5px;color:var(--clay);}
+.reco-tags a:hover em{color:var(--straw-soft);}
+
+/* 时间线 */
+.timeline{list-style:none;margin:0;padding:0 0 0 22px;position:relative;}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--clay-soft),var(--line));}
+.timeline li{position:relative;padding:0 0 18px 12px;}
+.timeline li::before{
+  content:"";position:absolute;left:-22px;top:8px;width:10px;height:10px;border-radius:50%;
+  background:var(--paper);border:2px solid var(--bark);
+}
+.timeline li:first-child::before{background:var(--clay);border-color:var(--clay);}
+.timeline time{display:block;font-size:12px;color:var(--clay);font-weight:600;letter-spacing:.03em;}
+.timeline b{font-family:var(--serif);font-size:15.2px;color:var(--soil);display:block;margin:1px 0 3px;}
+.timeline span{font-size:13.4px;color:var(--ink-soft);line-height:1.65;}
+
+/* 引语卡 */
+.quote-card{
+  background:linear-gradient(140deg,rgba(201,160,106,.2),rgba(123,160,91,.14));
+  border:1px solid var(--line-strong);border-radius:var(--radius);
+  padding:20px 22px;position:relative;
+}
+.quote-card::before{
+  content:"“";font-family:var(--serif);font-size:56px;color:var(--clay);opacity:.35;
+  position:absolute;top:-4px;left:12px;line-height:1;
+}
+.quote-card p{font-family:var(--serif);font-size:16.2px;color:var(--soil);margin:0 0 10px;position:relative;z-index:1;line-height:1.8;}
+.quote-card footer{font-size:12.8px;color:var(--ink-soft);}
+
+/* 搜索结果高亮 */
+.mark{background:#ffe9a8;padding:0 1px;border-radius:2px;}
+
+/* ---------- 页尾 ---------- */
+.foot{
+  margin-top:44px;background:var(--soil);color:#d8c8b2;
+  border-top:4px solid var(--bark);
+}
+.foot-inner{max-width:var(--maxw);margin:0 auto;padding:44px 20px 26px;}
+.foot-top{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,.9fr));gap:32px;padding-bottom:30px;border-bottom:1px solid rgba(216,200,178,.18);}
+.foot-brand{display:flex;align-items:center;gap:11px;margin-bottom:13px;}
+.foot-brand .brand-name{color:#f7f1e6;}
+.foot-brand .brand-sub{color:#a8988a;}
+.foot-desc{font-size:13.6px;color:#bfae97;line-height:1.8;max-width:34em;}
+.foot-col h4{font-family:var(--serif);font-size:14px;color:#f0e4d2;margin-bottom:12px;letter-spacing:.08em;}
+.foot-col ul{list-style:none;margin:0;padding:0;}
+.foot-col li{margin-bottom:7px;}
+.foot-col a{font-size:13.4px;color:#bfae97;transition:.16s;}
+.foot-col a:hover{color:var(--straw);}
+.foot-bottom{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding-top:20px;font-size:12.4px;color:#9c8b75;}
+.foot-bottom p{margin:0;}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1180px){
+  .layout{grid-template-columns:170px minmax(0,1fr) 240px;gap:22px;}
+  .search-box input{width:110px;}
+}
+@media (max-width:1024px){
+  .layout{grid-template-columns:minmax(0,1fr) 258px;gap:24px;}
+  .col-left{display:none;}
+  .hero-inner{grid-template-columns:1fr;gap:34px;padding:40px 20px 48px;}
+  .hero-visual{max-width:560px;}
+  .foot-top{grid-template-columns:1fr 1fr;gap:26px;}
+  .nav{display:none;}
+  .head-actions{margin-left:auto;}
+}
+@media (max-width:740px){
+  :root{--ann-h:34px;--head-h:58px;}
+  .layout{grid-template-columns:minmax(0,1fr);gap:0;padding:22px 16px 6px;}
+  .col-right{position:static;margin-top:34px;}
+  .col-left{display:block;position:static;margin-bottom:22px;}
+  .channel-list{display:flex;flex-wrap:wrap;gap:6px;}
+  .channel-list a{padding:6px 11px;background:var(--cream);border:1px solid var(--line);font-size:13px;}
+  .channel-list .cnt{display:none;}
+  .ann-label{display:none;}
+  .ann-text{font-size:12.5px;}
+  .head-inner{gap:12px;padding:0 14px;}
+  .brand-name{font-size:17px;}
+  .brand-sub{display:none;}
+  .search-wrap{display:none;}
+  .live-chip{font-size:12px;padding:5px 10px;}
+  .hero-inner{padding:30px 16px 40px;}
+  h1{font-size:29px;}
+  .hero-lead{font-size:15px;}
+  .btn{padding:10px 17px;font-size:14px;}
+  .hero-stats{gap:18px;}
+  .hero-stat strong{font-size:19px;}
+  .float-card{position:static;margin-top:14px;}
+  .article{padding:18px 16px;}
+  .mod-head h2{font-size:19px;}
+  .news-item{grid-template-columns:96px minmax(0,1fr);gap:12px;}
+  .dyn-list li{flex-wrap:wrap;gap:6px;}
+  .dyn-list time{min-width:70px;}
+  .dyn-tag{order:3;}
+  .faq-body{padding-left:18px;}
+  .foot-top{grid-template-columns:1fr;}
+  .foot-inner{padding:32px 16px 22px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 吸顶公告条 -->
+<div class="annbar" role="region" aria-label="直播公告">
+  <div class="ann-inner">
+    <span class="ann-dot" aria-hidden="true"></span>
+    <span class="ann-label">今日直播</span>
+    <span class="ann-text"><b>11 月 25 日 19:30</b>「谷仓夜话·第 42 期」开播，新增 3 条现场观察记录与 1 段无水回放</span>
+    <a class="ann-link" href="#latest">查看节目单 →</a>
+  </div>
+</div>
+
+<!-- 吸顶页头 -->
+<header class="head">
+  <div class="head-inner">
+    <a class="brand" href="#top" aria-label="牲生话正在直播官网 首页">
+      <svg class="brand-mark" viewBox="0 0 40 40" role="img" aria-label="牲生话标志">
+        <rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="#3a2c21"/>
+        <path d="M9 21.5c0-1.6 1.3-2.9 2.9-2.9h3.2l2.2-4.6c.5-1 1.9-1 2.4 0l2.2 4.6h3.2c1.6 0 2.9 1.3 2.9 2.9v4.8a2.6 2.6 0 0 1-2.6 2.6H11.6A2.6 2.6 0 0 1 9 26.3z" fill="#c9a06a"/>
+        <circle cx="15" cy="23.6" r="1.5" fill="#3a2c21"/>
+        <circle cx="25" cy="23.6" r="1.5" fill="#3a2c21"/>
+        <path d="M17.6 27.6h4.8" stroke="#3a2c21" stroke-width="1.6" stroke-linecap="round"/>
+        <circle cx="31.5" cy="10.5" r="3.4" fill="#b4552f"/>
+        <path d="M31.5 8.6v2.1l1.4.9" stroke="#f7f1e6" stroke-width="1" stroke-linecap="round" fill="none"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">牲生话正在直播官网</span>
+        <span class="brand-sub">LIVE FROM THE BARN</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="#overview">直播概览</a>
+      <a href="#featured">精选节目</a>
+      <a href="#latest">最新动态</a>
+      <a href="#category">分类频道</a>
+      <a href="#deep">深度解析</a>
+      <a href="#guide">观看指南</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="head-actions">
+      <span class="live-chip"><span class="ann-dot" aria-hidden="true"></span>正在直播</span>
+      <div class="search-wrap">
+        <form class="search-box" role="search" id="searchForm">
+          <label for="siteSearch" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索节目或条目</label>
+          <input id="siteSearch" type="search" placeholder="搜索节目 / 条目" autocomplete="off">
+          <button type="submit" aria-label="搜索">⌕</button>
+        </form>
+        <div class="search-feedback" id="searchFeedback" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- 首屏 -->
+<section class="hero" id="top">
+  <div class="hero-bg" aria-hidden="true">
+    <svg viewBox="0 0 1440 480" preserveAspectRatio="none" width="100%" height="100%">
+      <defs>
+        <pattern id="fieldLines" width="46" height="46" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+          <line x1="0" y1="0" x2="0" y2="46" stroke="#c9a06a" stroke-width="1" opacity=".22"/>
+        </pattern>
+      </defs>
+      <rect width="1440" height="480" fill="url(#fieldLines)"/>
+      <circle cx="1230" cy="90" r="120" fill="#e8b79c" opacity=".28"/>
+      <circle cx="160" cy="400" r="150" fill="#7ba05b" opacity=".16"/>
+    </svg>
+  </div>
+  <div class="hero-inner">
+    <div>
+      <span class="hero-eyebrow"><span class="ann-dot" aria-hidden="true"></span>2026 年 11 月 25 日 · 第 42 期连播</span>
+      <h1>牲生话正在直播官网</h1>
+      <p class="hero-lead">从清晨的谷仓清扫到夜里的火塘闲谈，牲生话把农场一天里的真实劳作、喂养细节与生活实验做成不间断的慢直播。这里收录每期节目单、可回看的观察档案，以及观众在弹幕和评论区留下的具体讨论。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#latest">进入今日节目单</a>
+        <a class="btn btn-ghost" href="#featured">浏览精选回放</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><strong>1,286</strong><span>已归档直播场次</span></div>
+        <div class="hero-stat"><strong>42</strong><span>本期连续播出期数</span></div>
+        <div class="hero-stat"><strong>19:30</strong><span>今晚开播时间</span></div>
+        <div class="hero-stat"><strong>6</strong><span>常驻观察栏目</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="screen">
+        <svg viewBox="0 0 640 400" role="img" aria-label="牲生话谷仓直播间画面示意">
+          <defs>
+            <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#6c5238"/>
+              <stop offset="1" stop-color="#33261a"/>
+            </linearGradient>
+            <linearGradient id="lampG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffdca8" stop-opacity=".85"/>
+              <stop offset="1" stop-color="#ffdca8" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect width="640" height="400" fill="url(#skyG)"/>
+          <path d="M0 250 L640 250 L640 400 L0 400 Z" fill="#241a12"/>
+          <path d="M70 250 L70 130 L320 60 L570 130 L570 250 Z" fill="#3f2f21"/>
+          <path d="M70 130 L320 60 L570 130" fill="none" stroke="#7a5c3e" stroke-width="5"/>
+          <rect x="150" y="150" width="90" height="100" rx="6" fill="#5a4433"/>
+          <rect x="400" y="150" width="90" height="100" rx="6" fill="#5a4433"/>
+          <rect x="286" y="170" width="68" height="80" rx="4" fill="#8a6a48" opacity=".7"/>
+          <path d="M320 40 L320 0" stroke="#c9a06a" stroke-width="3"/>
+          <circle cx="320" cy="58" r="14" fill="#ffdca8"/>
+          <path d="M296 58 L344 58 L360 300 L280 300 Z" fill="url(#lampG)" opacity=".55"/>
+          <ellipse cx="320" cy="352" rx="190" ry="26" fill="#1a120c" opacity=".8"/>
+          <g fill="#c9a06a" opacity=".9">
+            <ellipse cx="250" cy="300" rx="34" ry="20"/>
+            <rect x="236" y="316" width="6" height="26" rx="3"/>
+            <rect x="258" y="316" width="6" height="26" rx="3"/>
+          </g>
+          <g fill="#e7d3b4" opacity=".8">
+            <ellipse cx="392" cy="304" rx="30" ry="18"/>
+            <rect x="380" y="318" width="5" height="22" rx="2.5"/>
+            <rect x="400" y="318" width="5" height="22" rx="2.5"/>
+          </g>
+          <circle cx="250" cy="296" r="3" fill="#33261a"/>
+          <circle cx="392" cy="300" r="2.6" fill="#33261a"/>
+        </svg>
+        <span class="screen-badge"><span class="ann-dot" aria-hidden="true"></span>LIVE</span>
+        <span class="screen-time">19:30 · 第 42 期</span>
+        <div class="screen-cap">
+          <strong>谷仓夜话 · 第 42 期</strong>
+          今晚主题：冬季垫草更换与幼畜保温，现场连麦兽医站值班员。
+        </div>
+      </div>
+      <div class="float-card">
+        <b>今日在线 3,142 人</b>
+        弹幕互动 860 条 · 打赏折合饲料 12 袋
+        <div class="mini-bar" aria-hidden="true"><i></i></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 三栏主体 -->
+<div class="layout" id="mainLayout">
+
+  <!-- 左频道索引 -->
+  <aside class="col-left" aria-label="频道索引">
+    <div class="panel panel-pad">
+      <div class="panel-title">频道索引</div>
+      <ul class="channel-list">
+        <li><a href="#category">谷仓日常 <span class="cnt">218</span></a></li>
+        <li><a href="#category">喂养记录 <span class="cnt">176</span></a></li>
+        <li><a href="#category">幼畜观察 <span class="cnt">142</span></a></li>
+        <li><a href="#category">田间劳作 <span class="cnt">134</span></a></li>
+        <li><a href="#category">生活实验 <span class="cnt">96</span></a></li>
+        <li><a href="#category">夜话连麦 <span class="cnt">88</span></a></li>
+        <li><a href="#category">节气农事 <span class="cnt">72</span></a></li>
+        <li><a href="#category">回放档案 <span class="cnt">360</span></a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- 主内容 -->
+  <main>
+
+    <!-- 1 主题领域概览 -->
+    <section class="module" id="overview">
+      <div class="mod-head">
+        <h2>牲生话直播在讲什么</h2>
+        <span class="mod-sub">领域概览 · 约 420 字</span>
+      </div>
+      <div class="rule"></div>
+      <div class="overview-text">
+        <p>牲生话是一档以农场真实一天为素材的慢直播节目，内容不靠剧本，而靠可核对的日常流程：几点放料、垫草多久换一次、幼畜体温异常时先做什么。它把“养殖”这件通常写在手册里的事拆成可观看的动作，观众看到的是操作顺序、工具选择与判断依据，而不是结论式的经验。</p>
+        <p>目前的直播方向大致分为四类。<strong>谷仓日常</strong>记录清扫、通风、储料与环境维护，适合想了解棚舍管理细节的人；<strong>喂养记录</strong>按畜种和生长阶段给出配方与投喂节奏，是最常被回看的类型；<strong>幼畜观察</strong>聚焦出生后前两周的保温、初乳与异常识别，信息密度最高；<strong>生活实验</strong>则是把发酵床、简易饮水器、自制保温灯这类低成本改造放到镜头前试错，允许失败。</p>
+        <p>此外还有两条偏交流的内容线：<strong>夜话连麦</strong>每晚请一位从业者或兽医值班员回答问题，把弹幕里的具体疑问当场拆解；<strong>节气农事</strong>按二十四节气安排主题，比如霜降前后讲青贮封窖、立冬前后讲圈舍防风。这些方向共同构成了牲生话的内容骨架，也让不同需求的观众能快速找到自己关心的那一段。</p>
+      </div>
+    </section>
+
+    <!-- 2 精选内容推荐 -->
+    <section class="module" id="featured">
+      <div class="mod-head">
+        <h2>精选节目与回放档案</h2>
+        <span class="mod-sub">9 个可直接回看的具体条目</span>
+      </div>
+      <p class="mod-intro">以下条目均可在回放档案中找到完整录像，标注的热度为近 7 天累计观看与弹幕量折算值。</p>
+      <div class="card-grid">
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/gucang-yehua42/400/300" width="400" height="300" loading="lazy" alt="谷仓夜话第42期幼畜保温直播画面">
+            <span class="card-type">夜话连麦</span>
+          </div>
+          <div class="card-body">
+            <h3>谷仓夜话 · 第 42 期：幼畜保温三件套</h3>
+            <div class="tag-row"><span class="tag">幼畜观察</span><span class="tag">保温灯</span><span class="tag">连麦问答</span></div>
+            <p class="card-desc">现场演示红外保温灯、草垫与挡风帘的组合方式，并对比三种布置下凌晨两点的地面温度，兽医站值班员在线回答“温度够但幼畜仍扎堆”的原因。</p>
+            <div class="card-foot"><span class="heat">热度 9.6</span><span>11-25 · 82 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/weiyang-peifang11/400/300" width="400" height="300" loading="lazy" alt="冬季青贮与精料配比喂养记录封面">
+            <span class="card-type">喂养记录</span>
+          </div>
+          <div class="card-body">
+            <h3>冬季青贮开窖与精料配比实录</h3>
+            <div class="tag-row"><span class="tag">青贮</span><span class="tag">精粗比</span><span class="tag">成本核算</span></div>
+            <p class="card-desc">从开窖第一刀到日粮称重全程跟拍，记录青贮断面取样、酸味判断和精粗比从 3:7 调到 4:6 的两周过渡，附一张按头均日成本折算的手写表。</p>
+            <div class="card-foot"><span class="heat">热度 9.1</span><span>11-22 · 96 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/youxu-baowen07/400/300" width="400" height="300" loading="lazy" alt="新生幼畜初乳喂养观察记录封面">
+            <span class="card-type">幼畜观察</span>
+          </div>
+          <div class="card-body">
+            <h3>新生幼畜初乳两小时观察记录</h3>
+            <div class="tag-row"><span class="tag">初乳</span><span class="tag">体温监测</span><span class="tag">站立反射</span></div>
+            <p class="card-desc">把出生后 120 分钟拆成六个节点，逐段记录吮吸意愿、站立尝试与体温变化，重点讲清“看起来没劲”与真正需要干预之间的判断界线。</p>
+            <div class="card-foot"><span class="heat">热度 8.8</span><span>11-19 · 64 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/fajiaochuang03/400/300" width="400" height="300" loading="lazy" alt="发酵床翻堆改造实验现场封面">
+            <span class="card-type">生活实验</span>
+          </div>
+          <div class="card-body">
+            <h3>发酵床翻堆改造：三个月后的真实结果</h3>
+            <div class="tag-row"><span class="tag">发酵床</span><span class="tag">菌种</span><span class="tag">失败复盘</span></div>
+            <p class="card-desc">回访 8 月搭的那张发酵床，测表层与中心温差、看垫料结块位置，坦白说明因为通风不足导致局部死床，并给出二次翻堆与补菌的具体做法。</p>
+            <div class="card-foot"><span class="heat">热度 8.5</span><span>11-17 · 71 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/tianjian-qingzhu15/400/300" width="400" height="300" loading="lazy" alt="霜降青贮封窖田间劳作记录封面">
+            <span class="card-type">节气农事</span>
+          </div>
+          <div class="card-body">
+            <h3>霜降青贮封窖全流程</h3>
+            <div class="tag-row"><span class="tag">青贮</span><span class="tag">压实</span><span class="tag">密封</span></div>
+            <p class="card-desc">从收割含水率判断到逐层压实、覆膜压边，镜头贴着窖口拍，能看清每一层踩压的密度差异，也记录了封窖后前三天排气口的变化。</p>
+            <div class="card-foot"><span class="heat">热度 8.2</span><span>11-12 · 58 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/gucang-qingsao09/400/300" width="400" height="300" loading="lazy" alt="谷仓清扫与通风维护日常直播封面">
+            <span class="card-type">谷仓日常</span>
+          </div>
+          <div class="card-body">
+            <h3>谷仓清扫与冬季通风窗口</h3>
+            <div class="tag-row"><span class="tag">棚舍管理</span><span class="tag">通风</span><span class="tag">氨气</span></div>
+            <p class="card-desc">用一支检测管测不同时段氨气浓度，演示如何在保温与换气之间找平衡：开哪几扇窗、开多久、什么天气不开，全部按当天实测数据决定。</p>
+            <div class="card-foot"><span class="heat">热度 7.9</span><span>11-09 · 47 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/yinshuiqi06/400/300" width="400" height="300" loading="lazy" alt="自制恒温饮水器改造实验封面">
+            <span class="card-type">生活实验</span>
+          </div>
+          <div class="card-body">
+            <h3>自制恒温饮水器：成本 180 元的冬季方案</h3>
+            <div class="tag-row"><span class="tag">饮水器</span><span class="tag">加热棒</span><span class="tag">用电安全</span></div>
+            <p class="card-desc">用浮球阀、保温桶与低压加热棒拼一套饮水装置，连续测 72 小时水温与耗电，也把接线防潮和漏电保护的做法拆开讲了一遍。</p>
+            <div class="card-foot"><span class="heat">热度 7.7</span><span>11-06 · 53 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/mucaodabao12/400/300" width="400" height="300" loading="lazy" alt="苜蓿干草打捆储存观察封面">
+            <span class="card-type">喂养记录</span>
+          </div>
+          <div class="card-body">
+            <h3>苜蓿干草打捆与霉变识别</h3>
+            <div class="tag-row"><span class="tag">干草</span><span class="tag">含水率</span><span class="tag">储存</span></div>
+            <p class="card-desc">现场开捆三批不同日期的苜蓿，用气味、颜色和手感区分可喂与可疑，讲清打捆时的含水率红线，以及堆垛留缝为什么比密封更要紧。</p>
+            <div class="card-foot"><span class="heat">热度 7.4</span><span>11-03 · 42 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/yehua-dianmang21/400/300" width="400" height="300" loading="lazy" alt="夜话连麦弹幕答疑专场封面">
+            <span class="card-type">夜话连麦</span>
+          </div>
+          <div class="card-body">
+            <h3>弹幕答疑专场：新手最常问的 20 个问题</h3>
+            <div class="tag-row"><span class="tag">入门</span><span class="tag">选种</span><span class="tag">防疫</span></div>
+            <p class="card-desc">把弹幕里反复出现的问题集中回答，涉及养几只起步、疫苗怎么排期、饲料自配还是买成品，每个问题都给出可执行的下一步而不是笼统建议。</p>
+            <div class="card-foot"><span class="heat">热度 7.2</span><span>10-30 · 88 分钟</span></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3 最新更新 / 动态 -->
+    <section class="module" id="latest">
+      <div class="mod-head">
+        <h2>最新更新与今日节目单</h2>
+        <span class="mod-sub">11 月 25 日当天及近期变动</span>
+      </div>
+      <ul class="dyn-list">
+        <li><time>今天 19:30</time><div class="dyn-main"><b>谷仓夜话 · 第 42 期开播</b><span>主题为幼畜保温三件套，兽医站值班员连麦答疑，预计时长 80 分钟。</span></div><span class="dyn-tag">直播中</span></li>
+        <li><time>今天 16:10</time><div class="dyn-main"><b>「新生幼畜初乳两小时观察记录」上线完整回放</b><span>补充了原直播未播出的体温复测片段，共 9 分钟。</span></div><span class="dyn-tag">回放</span></li>
+        <li><time>今天 11:20</time><div class="dyn-main"><b>冬季青贮开窖纪实新增第三集</b><span>本集讲二次发酵的判断，附取样照片与酸度记录表。</span></div><span class="dyn-tag">喂养记录</span></li>
+        <li><time>今天 08:05</time><div class="dyn-main"><b>谷仓晨间清扫照常直播</b><span>记录通风窗口从 08:05 开到 09:10，氨气检测值已写入当日观察日志。</span></div><span class="dyn-tag">谷仓日常</span></li>
+        <li><time>昨天 21:40</time><div class="dyn-main"><b>发酵床翻堆改造实验发布二次回访</b><span>补测了中心温度，局部死床区域已翻堆并补菌，等待两周后复检。</span></div><span class="dyn-tag">生活实验</span></li>
+        <li><time>昨天 18:15</time><div class="dyn-main"><b>节气农事栏目预告立冬专题</b><span>11 月 28 日播出圈舍防风与饮水防冻，观众可在评论区提交自家棚舍照片。</span></div><span class="dyn-tag">预告</span></li>
+        <li><time>11 月 23 日</time><div class="dyn-main"><b>「自制恒温饮水器」补充用电安全说明</b><span>在回放末尾追加 4 分钟，讲漏电保护与线路防潮的接线细节。</span></div><span class="dyn-tag">修订</span></li>
+        <li><time>11 月 21 日</time><div class="dyn-main"><b>回放档案新开放 12 条早期场次</b><span>包含 2025 年春季的喂养记录与三次失败实验复盘。</span></div><span class="dyn-tag">档案</span></li>
+        <li><time>11 月 19 日</time><div class="dyn-main"><b>「初乳两小时」直播场次观看破 3 万</b><span>评论区新增大量关于幼畜站立反射的讨论，已整理为问答条目。</span></div><span class="dyn-tag">社区</span></li>
+        <li><time>11 月 16 日</time><div class="dyn-main"><b>夜话连麦更换连麦值班安排</b><span>每周二、周五固定兽医值班员，其余场次由养殖户轮值。</span></div><span class="dyn-tag">安排</span></li>
+        <li><time>11 月 12 日</time><div class="dyn-main"><b>霜降青贮封窖全流程归档</b><span>补入封窖后三天的排气口变化延时摄影，共 2 分 40 秒。</span></div><span class="dyn-tag">节气农事</span></li>
+      </ul>
+    </section>
+
+    <!-- 4 分类入口 -->
+    <section class="module" id="category">
+      <div class="mod-head">
+        <h2>按内容方向找节目</h2>
+        <span class="mod-sub">8 个常设分类</span>
+      </div>
+      <p class="mod-intro">每个分类对应一类可搜索的节目主题，点击后回到对应栏目位置，便于按需回看。</p>
+      <div class="cat-grid">
+        <a class="cat-item" href="#featured"><b>谷仓日常</b><span>清扫、通风、储料与环境维护的连续记录。</span><em>218 场归档</em></a>
+        <a class="cat-item" href="#featured"><b>喂养记录</b><span>按畜种与生长阶段给出配方与投喂节奏。</span><em>176 场归档</em></a>
+        <a class="cat-item" href="#featured"><b>幼畜观察</b><span>出生前两周的保温、初乳与异常识别。</span><em>142 场归档</em></a>
+        <a class="cat-item" href="#featured"><b>田间劳作</b><span>青贮、干草、地块轮作与农机操作实录。</span><em>134 场归档</em></a>
+        <a class="cat-item" href="#featured"><b>生活实验</b><span>低成本改造与自制工具，允许失败与复盘。</span><em>96 场归档</em></a>
+        <a class="cat-item" href="#featured"><b>夜话连麦</b><span>每晚一位从业者或兽医值班员现场答疑。</span><em>88 场归档</em></a>
+        <a class="cat-item" href="#featured"><b>节气农事</b><span>按二十四节气安排主题，讲当季该做什么。</span><em>72 场归档</em></a>
+        <a class="cat-item" href="#featured"><b>回放档案</b><span>全部历史场次按时间与主题双维度可检索。</span><em>360 条回放</em></a>
+      </div>
+    </section>
+
+    <!-- 5 深度解析 -->
+    <section class="module" id="deep">
+      <div class="mod-head">
+        <h2>深度解析：牲生话的几类内容到底差在哪</h2>
+        <span class="mod-sub">约 820 字</span>
+      </div>
+      <div class="article">
+        <p>很多观众第一次进来会误以为这是一档连续剧式的农场记录，实际上牲生话的场次之间并不共享剧情，它共享的是一套判断标准。理解这套标准，比记住哪一期讲了什么更重要。</p>
+
+        <h3>一、谷仓日常与喂养记录：一个是环境，一个是投入</h3>
+        <p>谷仓日常看起来最“没事发生”，却决定了后面所有内容的上限。清扫频次、垫草厚度、通风时长，这些动作直接影响氨气浓度和蹄部健康。看这类场次时，重点不是看人干活，而是看<strong>他依据什么决定开窗</strong>：是固定时间，还是看了检测管读数、闻了气味、摸了地面湿度。牲生话的做法是把判断依据说出来，观众才能迁移到自己的棚舍。</p>
+        <p>喂养记录则更接近“投入产出”问题。同一批畜，精粗比调 10%，日增重和料肉比都会变。节目里常见的一种误导是只报配方不报成本，而这里的场次通常会同时给出头均日成本与体重变化，让观众自己算这笔账值不值。</p>
+
+        <h3>二、幼畜观察：信息密度最高，也最容易被误读</h3>
+        <p>幼畜观察是回看率最高的分类，原因很直接：新手在这一阶段最容易慌。但这类内容有两个常见误读。第一，把“某一只幼畜的表现”当成普遍规律。节目里出现的体温、站立时间、吮吸频次，都标注了当天的环境温度与出生体重，脱离这些条件直接套用数值没有意义。第二，把干预当成越早越好。实际上多数观察节点的意义在于<strong>设定等待的边界</strong>——比如出生后多久还没站立才需要人工辅助。</p>
+        <div class="callout"><b>观看提示：</b>看幼畜类场次时，建议先看当日环境温度和出生体重，再看行为记录，最后才看干预动作。顺序反了，容易把个案当成通用方案。</div>
+
+        <h3>三、生活实验：允许失败，但要有可复现的记录</h3>
+        <p>发酵床、恒温饮水器、自制保温灯，这些实验的共同点是用低成本替代成品设备。这类内容的价值不在“成功”，而在<strong>失败点是否说清楚</strong>。比如发酵床那次局部死床，节目没有只讲翻堆多辛苦，而是复盘了通风不足与垫料含水率偏高的叠加影响，并给出二次补菌的具体用量。对观众来说，这比一个“三个月没换垫料”的结论有用得多。</p>
+
+        <h3>四、夜话连麦与节气农事：把零散问题收进时间轴</h3>
+        <p>夜话连麦回答的是具体疑问，节气农事解决的是“什么时候做什么”。两者互补：前者按问题组织，后者按时间组织。下面这张表可以帮助判断该去哪个分类找答案。</p>
+
+        <table class="cmp-table">
+          <thead>
+            <tr><th>你的问题</th><th>优先看</th><th>判断依据</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>棚里有味、地面潮</td><td>谷仓日常</td><td>看通风窗口与垫草更换频次</td></tr>
+            <tr><td>日增重不理想、成本偏高</td><td>喂养记录</td><td>比对精粗比与头均日成本</td></tr>
+            <tr><td>幼畜不吃奶、站不稳</td><td>幼畜观察</td><td>先看环境温度与出生体重</td></tr>
+            <tr><td>想低成本改善饮水或保温</td><td>生活实验</td><td>看失败复盘与用电安全说明</td></tr>
+            <tr><td>不知道当前季节该做什么</td><td>节气农事</td><td>按节气专题顺序回看</td></tr>
+          </tbody>
+        </table>
+
+        <h3>五、回放档案的两种检索方式</h3>
+        <p>回放档案可按时间与主题双维度检索。按时间适合追连续记录，比如青贮开窖系列三集；按主题适合解决具体问题，比如把所有幼畜观察场次按出生季节排一遍，就能看出不同气温条件下保温方案的区别。两种方式交替使用，往往比单看某一期更能建立判断力。</p>
+      </div>
+    </section>
+
+    <!-- 6 体验指南 -->
+    <section class="module" id="guide">
+      <div class="mod-head">
+        <h2>观看顺序与投入判断</h2>
+        <span class="mod-sub">怎么安排第一次回看</span>
+      </div>
+      <ol class="steps">
+        <li><b>先看一期谷仓日常，建立环境基线</b><span>不必挑最新，任选一期完整清扫记录即可。重点观察开窗依据、垫草厚度和检测读数，形成对棚舍状态的参照。</span></li>
+        <li><b>再按自家畜种找对应喂养记录</b><span>同一畜种不同生长阶段的配方差异很大，先确认节目里的阶段与你当前阶段一致，再看精粗比与成本数据。</span></li>
+        <li><b>有幼畜时插入幼畜观察场次</b><span>优先看与当前气温接近的场次，注意节目标注的出生体重与体温复测间隔，避免直接套用数值。</span></li>
+        <li><b>遇到具体疑问去夜话连麦找同类问题</b><span>连麦场次按问题组织，搜索关键词即可定位；若问题涉及季节安排，改看节气农事专题。</span></li>
+        <li><b>想改造设备先看生活实验的失败复盘</b><span>重点看失败原因与二次修正，而不是只看成品效果。涉及用电的部分务必看完整安全说明。</span></li>
+      </ol>
+      <p class="mod-intro" style="margin-top:16px;">判断一个条目值不值得投入时间，可以看三点：是否标注了环境条件、是否给出成本或耗时、是否说明失败或例外情况。三项齐全的场次通常信息密度更高，也更适合反复回看。</p>
+    </section>
+
+    <!-- 7 FAQ -->
+    <section class="module" id="faq">
+      <div class="mod-head">
+        <h2>常见问答</h2>
+        <span class="mod-sub">6 个高频问题</span>
+      </div>
+      <div class="faq-list">
+        <details class="faq">
+          <summary>牲生话一般多久更新一次直播？</summary>
+          <div class="faq-body">日常场次基本每天固定，晨间清扫约在 08:00 前后开播，晚间夜话连麦在 19:30。喂养记录与幼畜观察不按固定档期，而是跟着实际生产节奏走，通常一周两到三次。回放一般在场次结束后两小时内归档。</div>
+        </details>
+        <details class="faq">
+          <summary>谷仓日常和喂养记录有什么区别？</summary>
+          <div class="faq-body">谷仓日常解决环境问题，关注清扫、通风、垫草与储料，判断依据多是氨气浓度、地面湿度这类可测指标；喂养记录解决投入问题，关注配方、精粗比与日增重，通常会给成本数据。两者常被一起看，因为环境不达标时，再好的配方效果也会打折。</div>
+        </details>
+        <details class="faq">
+          <summary>第一次接触的话，从哪个条目开始看比较好？</summary>
+          <div class="faq-body">建议先看「谷仓清扫与冬季通风窗口」这类日常场次，建立对棚舍状态的基本参照，再看与你畜种一致的喂养记录。如果家里正有新生幼畜，可直接插入「新生幼畜初乳两小时观察记录」，但要注意先看节目标注的环境温度与出生体重。</div>
+        </details>
+        <details class="faq">
+          <summary>幼畜观察里的体温数值可以直接套用吗？</summary>
+          <div class="faq-body">不建议直接套用。节目里的体温记录都附带了环境温度、出生体重和测量时间点，同一数值在不同条件下含义不同。更有用的做法是看节目如何设定等待边界，比如出生后多久仍不能站立才需要人工辅助，再结合自家情况判断。</div>
+        </details>
+        <details class="faq">
+          <summary>生活实验里的自制设备靠谱吗？</summary>
+          <div class="faq-body">节目会如实呈现失败案例，比如发酵床因通风不足出现局部死床。自制设备的价值在于低成本试错，但涉及用电的部分需要格外谨慎，恒温饮水器那期专门补充了漏电保护与线路防潮的说明，建议完整看完再动手。</div>
+        </details>
+        <details class="faq">
+          <summary>回放档案怎么按主题找？</summary>
+          <div class="faq-body">回放档案支持按时间与主题两个维度检索。按主题检索时，可用“青贮”“初乳”“发酵床”“氨气”这类具体词定位；按时间检索更适合追连续系列，比如冬季青贮开窖纪实目前已有三集，按上线顺序看更连贯。</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- 8 用户评论 -->
+    <section class="module" id="comments">
+      <div class="mod-head">
+        <h2>观众在讨论什么</h2>
+        <span class="mod-sub">15 条近期评论</span>
+      </div>
+      <div class="cmt-grid">
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7ba05b">林</span><span class="cmt-name">林间牧风</span><span class="cmt-time">今天 20:12</span></div><p class="cmt-body">第 42 期那个“温度够但幼畜扎堆”的解释很到位，原来是贼风的问题，之前一直以为是温度不够。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#b4552f">陈</span><span class="cmt-name">陈记小院</span><span class="cmt-time">今天 19:48</span></div><p class="cmt-body">青贮开窖第三集的取样照片能看清断面颜色，比文字描述直观多了。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7a5c3e">赵</span><span class="cmt-name">赵家槽头</span><span class="cmt-time">今天 17:30</span></div><p class="cmt-body">发酵床那次失败复盘挺诚实的，很多节目只讲成功，死床那段我反复看了两遍。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#4f6b3f">吴</span><span class="cmt-name">吴地慢耕</span><span class="cmt-time">今天 15:06</span></div><p class="cmt-body">恒温饮水器成本 180 元这个数字有点理想化，我这边材料买下来接近 240，建议节目标注地区差价。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#c9a06a">周</span><span class="cmt-name">周口小牧</span><span class="cmt-time">今天 13:22</span></div><p class="cmt-body">初乳两小时那个站立反射的节点讲得清楚，之前只知道要早吃初乳，不知道还要看站立。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7ba05b">孙</span><span class="cmt-name">孙家草垛</span><span class="cmt-time">今天 11:40</span></div><p class="cmt-body">霜降封窖那期压实密度拍得很细，能看出每层踩压的差别，这种细节别的地方看不到。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#b4552f">马</span><span class="cmt-name">马兰坡口</span><span class="cmt-time">昨天 22:15</span></div><p class="cmt-body">夜话连麦换值班安排的通知看到了，周二周五固定兽医这点挺好，方便提前攒问题。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7a5c3e">胡</span><span class="cmt-name">胡杨牧歌</span><span class="cmt-time">昨天 20:33</span></div><p class="cmt-body">苜蓿干草霉变识别那期用气味和手感判断，实操性强，但希望能出一期教怎么测含水率。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#4f6b3f">何</span><span class="cmt-name">何家后坡</span><span class="cmt-time">昨天 18:07</span></div><p class="cmt-body">弹幕答疑专场把新手问题集中回答，养几只起步那段说得实在，没有夸大收益。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#c9a06a">郭</span><span class="cmt-name">郭姓老农</span><span class="cmt-time">11 月 23 日</span></div><p class="cmt-body">通风窗口那段我照着试了一周，棚里气味确实淡了，但早上开窗时间得按自家朝向调整。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7ba05b">徐</span><span class="cmt-name">徐家圈舍</span><span class="cmt-time">11 月 22 日</span></div><p class="cmt-body">整体节奏偏慢，适合边干活边听，但想快速找答案是有点费时间，得靠回放档案检索。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#b4552f">罗</span><span class="cmt-name">罗家田埂</span><span class="cmt-time">11 月 21 日</span></div><p class="cmt-body">早期场次开放回放这事做得好，2025 年春季那几期喂养记录正好能对上我现在的阶段。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#7a5c3e">高</span><span class="cmt-name">高坡牧人</span><span class="cmt-time">11 月 19 日</span></div><p class="cmt-body">初乳那期破三万观看不意外，内容确实扎实，就是希望以后能标一下适用畜种范围。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#4f6b3f">梁</span><span class="cmt-name">梁下听雨</span><span class="cmt-time">11 月 16 日</span></div><p class="cmt-body">作为城市观众，看谷仓清扫那种日常反而很治愈，虽然很多操作看不懂。</p></div>
+        <div class="cmt"><div class="cmt-head"><span class="avatar" style="background:#c9a06a">谢</span><span class="cmt-name">谢家草场</span><span class="cmt-time">11 月 12 日</span></div><p class="cmt-body">青贮封窖后三天排气口变化的延时摄影补得好，之前一直不清楚排气到什么程度算正常。</p></div>
+      </div>
+    </section>
+
+    <!-- 9 相关资讯 -->
+    <section class="module" id="news">
+      <div class="mod-head">
+        <h2>相关资讯</h2>
+        <span class="mod-sub">6 条近期动态</span>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-qingzhu25/600/400" width="600" height="400" loading="lazy" alt="冬季青贮开窖纪实第三集上线配图">
+          <div class="news-body">
+            <div class="news-meta">2026-11-25 · 节目更新</div>
+            <h3>冬季青贮开窖纪实第三集上线，聚焦二次发酵判断</h3>
+            <p>本集补充了取样照片与酸度记录表，并说明开窖后前两周每天取料的顺序为什么会影响整窖稳定性。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-fajiao23/600/400" width="600" height="400" loading="lazy" alt="发酵床二次回访补测中心温度配图">
+          <div class="news-body">
+            <div class="news-meta">2026-11-24 · 实验回访</div>
+            <h3>发酵床翻堆改造发布二次回访，局部死床区域已补菌</h3>
+            <p>节目组补测了中心温度与垫料含水率，并说明通风不足与含水率偏高叠加导致死床的判断过程。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-yinshui23/600/400" width="600" height="400" loading="lazy" alt="自制恒温饮水器用电安全说明配图">
+          <div class="news-body">
+            <div class="news-meta">2026-11-23 · 内容修订</div>
+            <h3>自制恒温饮水器补充用电安全说明</h3>
+            <p>回放末尾追加四分钟，讲清漏电保护器选型、线路防潮处理与冬季结露环境下的接线做法。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-huifang21/600/400" width="600" height="400" loading="lazy" alt="回放档案开放早期场次配图">
+          <div class="news-body">
+            <div class="news-meta">2026-11-21 · 档案开放</div>
+            <h3>回放档案新开放 12 条早期场次</h3>
+            <p>包含 2025 年春季喂养记录与三次失败实验复盘，按主题检索即可看到同一问题的不同年份处理方式。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-churu19/600/400" width="600" height="400" loading="lazy" alt="初乳观察场次观看破三万配图">
+          <div class="news-body">
+            <div class="news-meta">2026-11-19 · 社区讨论</div>
+            <h3>初乳两小时观察场次观看破三万，站立反射成讨论焦点</h3>
+            <p>评论区围绕“出生后多久不能站立才需要人工辅助”展开讨论，节目组已把高频问题整理成问答条目。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://picsum.photos/seed/zixun-lidong16/600/400" width="600" height="400" loading="lazy" alt="立冬圈舍防风专题预告配图">
+          <div class="news-body">
+            <div class="news-meta">2026-11-16 · 播出预告</div>
+            <h3>节气农事预告立冬专题：圈舍防风与饮水防冻</h3>
+            <p>11 月 28 日播出，观众可在评论区提交自家棚舍照片，节目组将挑选三组在直播中逐项分析。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 10 相关推荐 -->
+    <section class="module" id="related">
+      <div class="mod-head">
+        <h2>延伸方向</h2>
+        <span class="mod-sub">按具体内容方向索引</span>
+      </div>
+      <div class="reco-tags">
+        <a href="#featured">青贮二次发酵判断 <em>喂养</em></a>
+        <a href="#featured">幼畜站立反射节点 <em>幼畜</em></a>
+        <a href="#featured">氨气检测与通风窗口 <em>环境</em></a>
+        <a href="#featured">发酵床补菌用量 <em>实验</em></a>
+        <a href="#featured">干草含水率红线 <em>储存</em></a>
+        <a href="#featured">饮水器漏电保护 <em>用电</em></a>
+        <a href="#featured">精粗比过渡节奏 <em>配方</em></a>
+        <a href="#featured">节气专题排期 <em>时间轴</em></a>
+      </div>
+    </section>
+
+    <!-- 11 补充板块：条目时间线 + 创作者证言 -->
+    <section class="module" id="timeline">
+      <div class="mod-head">
+        <h2>近期条目时间线</h2>
+        <span class="mod-sub">按上线顺序排列</span>
+      </div>
+      <ul class="timeline">
+        <li><time>2026-11-25</time><b>谷仓夜话 · 第 42 期：幼畜保温三件套</b><span>兽医站值班员连麦，现场对比三种保温布置的凌晨地面温度。</span></li>
+        <li><time>2026-11-24</time><b>发酵床翻堆改造二次回访</b><span>补测中心温度，说明局部死床的成因与二次补菌做法。</span></li>
+        <li><time>2026-11-22</time><b>冬季青贮开窖与精料配比实录</b><span>记录精粗比从 3:7 调到 4:6 的两周过渡与成本折算。</span></li>
+        <li><time>2026-11-19</time><b>新生幼畜初乳两小时观察记录</b><span>拆分六个观察节点，给出需要人工辅助的等待边界。</span></li>
+        <li><time>2026-11-12</time><b>霜降青贮封窖全流程</b><span>从含水率判断到逐层压实、覆膜压边全程跟拍。</span></li>
+        <li><time>2026-11-09</time><b>谷仓清扫与冬季通风窗口</b><span>用检测管测不同时段氨气浓度，演示保温与换气的平衡。</span></li>
+      </ul>
+      <div class="quote-card" style="margin-top:22px;">
+        <p>我们不太想拍“成功学”，更想把每天做得不对的地方也留下来。观众里有很多是刚开始养的人，他们需要的不是结论，是知道别人在同样情况下怎么判断。</p>
+        <footer>—— 牲生话节目组 · 2026 年 11 月 21 日回放档案开放说明</footer>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 右辅助栏 -->
+  <aside class="col-right" aria-label="热榜与更新流">
+    <div class="panel panel-pad" style="margin-bottom:18px;">
+      <div class="panel-title">回放热榜</div>
+      <ol class="rank-list">
+        <li><div><span class="rk-name">谷仓夜话 · 第 42 期</span><span class="rk-meta">热度 9.6 · 82 分钟</span></div></li>
+        <li><div><span class="rk-name">冬季青贮开窖与精料配比</span><span class="rk-meta">热度 9.1 · 96 分钟</span></div></li>
+        <li><div><span class="rk-name">新生幼畜初乳两小时观察</span><span class="rk-meta">热度 8.8 · 64 分钟</span></div></li>
+        <li><div><span class="rk-name">发酵床翻堆改造回访</span><span class="rk-meta">热度 8.5 · 71 分钟</span></div></li>
+        <li><div><span class="rk-name">霜降青贮封窖全流程</span><span class="rk-meta">热度 8.2 · 58 分钟</span></div></li>
+        <li><div><span class="rk-name">谷仓清扫与冬季通风窗口</span><span class="rk-meta">热度 7.9 · 47 分钟</span></div></li>
+        <li><div><span class="rk-name">自制恒温饮水器方案</span><span class="rk-meta">热度 7.7 · 53 分钟</span></div></li>
+      </ol>
+    </div>
+    <div class="panel panel-pad">
+      <div class="panel-title">更新流</div>
+      <ul class="update-feed">
+        <li><time>19:30</time><span>第 42 期夜话连麦开播</span></li>
+        <li><time>18:15</time><span>立冬专题预告发布</span></li>
+        <li><time>16:10</time><span>初乳观察补充回放片段</span></li>
+        <li><time>11:20</time><span>青贮纪实第三集上线</span></li>
+        <li><time>08:05</time><span>晨间清扫直播开始</span></li>
+        <li><time>昨天</time><span>发酵床二次回访发布</span></li>
+        <li><time>11-21</time><span>开放 12 条早期场次</span></li>
+      </ul>
+    </div>
+  </aside>
+
+</div>
+
+<!-- 页尾 -->
+<footer class="foot">
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div>
+        <div class="foot-brand">
+          <svg width="34" height="34" viewBox="0 0 40 40" role="img" aria-label="牲生话标志">
+            <rect x="1.5" y="1.5" width="37" height="37" rx="11" fill="#c9a06a"/>
+            <path d="M9 21.5c0-1.6 1.3-2.9 2.9-2.9h3.2l2.2-4.6c.5-1 1.9-1 2.4 0l2.2 4.6h3.2c1.6 0 2.9 1.3 2.9 2.9v4.8a2.6 2.6 0 0 1-2.6 2.6H11.6A2.6 2.6 0 0 1 9 26.3z" fill="#3a2c21"/>
+            <circle cx="15" cy="23.6" r="1.5" fill="#c9a06a"/>
+            <circle cx="25" cy="23.6" r="1.5" fill="#c9a06a"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">牲生话正在直播官网</span>
+            <span class="brand-sub">LIVE FROM THE BARN</span>
+          </span>
+        </div>
+        <p class="foot-desc">以农场真实一天为素材的慢直播与回放档案，记录谷仓日常、喂养记录、幼畜观察、生活实验与节气农事的具体做法与判断依据。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容分类</h4>
+        <ul>
+          <li><a href="#category">谷仓日常</a></li>
+          <li><a href="#category">喂养记录</a></li>
+          <li><a href="#category">幼畜观察</a></li>
+          <li><a href="#category">生活实验</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>节目栏目</h4>
+        <ul>
+          <li><a href="#latest">今日节目单</a></li>
+          <li><a href="#featured">精选回放</a></li>
+          <li><a href="#timeline">条目时间线</a></li>
+          <li><a href="#news">相关资讯</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>参与讨论</h4>
+        <ul>
+          <li><a href="#comments">观众评论</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#related">延伸方向</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>页面所列场次、热度、评论与时间为示例数据，用于呈现内容结构；节目与档案以实际播出为准。</p>
+      <p>© 2026 牲生话正在直播官网 · 内容整理与页面展示</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var form = document.getElementById('searchForm');
+  var input = document.getElementById('siteSearch');
+  var feedback = document.getElementById('searchFeedback');
+  var main = document.querySelector('main');
+  if(!form || !input || !feedback || !main) return;
+
+  var nodes = main.querySelectorAll('h2, h3, .card-desc, .dyn-main b, .dyn-main span, .cat-item b, .cat-item span, .faq summary, .cmt-body, .news-body h3, .news-body p, .reco-tags a, .timeline b, .timeline span, .rank-name, .cmp-table td, .article p, .steps b, .steps span');
+  var index = [];
+  nodes.forEach(function(n){
+    index.push({el:n, text:(n.textContent||'').trim().toLowerCase()});
+  });
+
+  function clearMarks(){
+    main.querySelectorAll('.mark').forEach(function(m){
+      var parent = m.parentNode;
+      parent.replaceChild(document.createTextNode(m.textContent), m);
+      parent.normalize();
+    });
+  }
+
+  function highlight(text){
+    var target = text.toLowerCase();
+    var count = 0;
+    index.forEach(function(item){
+      if(item.text.indexOf(target) === -1) return;
+      var el = item.el;
+      if(el.querySelector('.mark')) return;
+      var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null, false);
+      var t;
+      while((t = walker.nextNode())){
+        var lower = t.nodeValue.toLowerCase();
+        var pos = lower.indexOf(target);
+        if(pos === -1) continue;
+        var range = document.createRange();
+        range.setStart(t, pos);
+        range.setEnd(t, pos + target.length);
+        var mark = document.createElement('span');
+        mark.className = 'mark';
+        try{
+          range.surroundContents(mark);
+          count++;
+        }catch(e){}
+        break;
+      }
+    });
+    return count;
+  }
+
+  function show(msg){
+    feedback.innerHTML = msg;
+    feedback.classList.add('show');
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = input.value.trim();
+    clearMarks();
+    if(!q){
+      feedback.classList.remove('show');
+      return;
+    }
+    if(q.length < 1) return;
+    var hits = highlight(q);
+    if(hits > 0){
+      show('找到 <strong>' + hits + '</strong> 处与“' + q + '”相关的内容，已高亮标注。');
+      var first = main.querySelector('.mark');
+      if(first){
+        first.scrollIntoView({behavior:'smooth', block:'center'});
+      }
+    }else{
+      show('没有找到与“' + q + '”直接匹配的条目。可以试试“青贮”“初乳”“发酵床”“通风”等具体词。');
+    }
+  });
+
+  input.addEventListener('input', function(){
+    if(!input.value.trim()){
+      clearMarks();
+      feedback.classList.remove('show');
+    }
+  });
+})();
+</script>
+</body>
+                                                                                                                       </html>
